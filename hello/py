@@ -1,0 +1,5 @@
+print("Hello World!")
+print("Welcome to my first GitHub project!")
+
+name = input("Enter your name: ")
+print("Hello, " + name + "! Have a great day!")
